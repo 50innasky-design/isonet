@@ -1,0 +1,9 @@
+# runtime / local only — never commit these
+node_modules/
+data.json
+*.log
+*.local
+# secrets — keep OFF GitHub. Put these into Railway Variables instead.
+signing-key.pem
+admin.config.json
+.env
